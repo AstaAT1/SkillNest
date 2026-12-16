@@ -1,4 +1,5 @@
 USE skillnest;
+
 INSERT INTO
     courses (
         category_id,
@@ -12,7 +13,7 @@ INSERT INTO
 
 VALUES  (1, 'TypeScript Fundamentals', 'Learn TypeScript from scratch', 'Achraf Chaoub', 'debutant',  0, 180.00);
 
--- display a new course
+-- display a new course/
 SELECT * FROM courses WHERE title = 'TypeScript Fundamentals';
 
 -- display a draft course
