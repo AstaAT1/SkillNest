@@ -1,11 +1,11 @@
--- delete database -- we use IF EXISTS to check if this database already here or not , if not: dont give me error
+-- delete database we use IF EXISTS to check if this database already here or not , if not: dont give me error
 DROP DATABASE IF EXISTS skillnest;
 -- create database
 CREATE DATABASE skillnest;
 -- use database
 USE skillnest;
 
-    -- create table inside database 
+-- create table inside database.
 -- create table categories
 CREATE TABLE categories (
     id INT PRIMARY KEY AUTO_INCREMENT,

@@ -1,3 +1,5 @@
+-- jour 4
+
 -- Select the database
 USE skillnest;
 
